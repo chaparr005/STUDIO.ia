@@ -1,0 +1,33 @@
+name: NEXORA CI
+
+on:
+  push:
+    branches: [main, master, "feat/**"]
+  pull_request:
+    branches: [main, master]
+
+jobs:
+  verify:
+    name: Typecheck, Tests y Build
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout del repositorio
+        uses: actions/checkout@v4
+
+      - name: Configurar Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Instalar dependencias
+        run: npm install
+
+      - name: Verificar tipos TypeScript
+        run: npm run lint
+
+      - name: Ejecutar suite de pruebas (Vitest)
+        run: npm test
+
+      - name: Compilar frontend de producción (Vite)
+        run: npm run build

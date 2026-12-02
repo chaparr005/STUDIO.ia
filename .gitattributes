@@ -1,0 +1,8 @@
+# Normalizar finales de línea en GitHub entre Windows, macOS y Linux
+* text=auto eol=lf
+*.sql text eol=lf
+*.ts text eol=lf
+*.tsx text eol=lf
+*.json text eol=lf
+*.md text eol=lf
+*.yml text eol=lf

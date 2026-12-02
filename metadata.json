@@ -1,0 +1,8 @@
+{
+  "name": "Remix Remix Remix NEXORA.v.0.2",
+  "description": "Plataforma empresarial multiempresa con RBAC, RLS, NEXORA MASTER CONTROL, agentes de IA, orquestación n8n, integraciones progresivas y auditoría inmutable.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
